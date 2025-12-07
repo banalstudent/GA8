@@ -1,5 +1,9 @@
-﻿1,,,,
-0.155249743,1,,,
--0.887590537,-0.088209082,1,,
--0.914935646,-0.0881949,0.81497201,1,
-0.955250561,0.195052884,-0.853431443,-0.896128051,1
+﻿,Supplier_Lead_Time,Inventory_Levels,Order_Frequency,Delivery_Performance,Cost_Per_Unit
+Supplier_Lead_Time,1,,,,
+Inventory_Levels,0.155249743,1,,,
+Order_Frequency,-0.887590537,-0.088209082,1,,
+Delivery_Performance,-0.914935646,-0.0881949,0.81497201,1,
+Cost_Per_Unit,0.955250561,0.195052884,-0.853431443,-0.896128051,1
+,,,,,
+,,,,,
+,,,,,
